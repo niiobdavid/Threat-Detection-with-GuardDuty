@@ -6,6 +6,9 @@
 
 **Author:** Nii OB
 
+## Video Demonstration
+
+- ### [YouTube: Threat Detection with AWS GuardDuty](https://youtu.be/e95qmxyx0mc)
 ---
 
 ## Introducing Today's Project!
